@@ -1,9 +1,12 @@
 ```C#
-// Getting a single color.
+// Get a single color.
 Color skyColor = GW2Api.Colors.GetColorById(10);
 
+// Get a single color in a specific language.
+RequestedLanguage language = RequestedLanguage.de;
+Color skyColor = GW2Api.Colors.GetColorById(10, language);
 
-// Getting all colors.
+// Get all colors.
 Dictionary<int, Lazy<Color>> allColors = GW2Api.Colors.GetAllColors();
 
 // Colors will be loaded once they are needed.
