@@ -3,5 +3,6 @@
   * /V1/
   * /V2/
     * [[Colors|Colors]]
+    * [[Currencies|Currencies]]
     * [[Build|Build]]
     * [[Worlds|Worlds]]
