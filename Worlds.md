@@ -3,7 +3,7 @@
 World pikenSquare = GW2Api.Worlds.GetWorldById(2012);
 
 // Get multiple worlds with language.
-RequestedLanguage language = RequestedLanguage.fr;
+RequestedLanguage language = RequestedLanguage.de;
 IEnumerable<World> worlds = GW2Api.Worlds.GetWorldById(language, 1001, 2012);
 
 // Get all worlds.
