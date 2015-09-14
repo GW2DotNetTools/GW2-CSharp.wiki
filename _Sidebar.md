@@ -5,6 +5,7 @@
     * [[Build|Build]]
     * [[Colors|Colors]]
     * [[Currencies|Currencies]]
+    * [[Files|Files]]
     * [[Quaggans|Quaggans]]
     * [[Worlds|Worlds]]
   * Services
