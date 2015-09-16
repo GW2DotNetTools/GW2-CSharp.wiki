@@ -10,6 +10,7 @@
   * [[Currencies|Currencies]]
   * [[Files|Files]]
   * [[Quaggans|Quaggans]]
+  * [[Tokeninfo|Tokeninfo]]
   * [[Worlds|Worlds]]
 * **Services**
   * [[Render Service|Render Service]]
