@@ -10,7 +10,7 @@
   * [[Currencies|Currencies]]
   * [[Files|Files]]
   * **PvP/**
-  * [[Stats|Stats]]
+    * [[Stats|Stats]]
   * [[Quaggans|Quaggans]]
   * [[Tokeninfo|Tokeninfo]]
   * [[Worlds|Worlds]]
