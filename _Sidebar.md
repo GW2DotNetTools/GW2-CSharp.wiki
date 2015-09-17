@@ -9,6 +9,8 @@
     * [[Gems|Gems]]
   * [[Currencies|Currencies]]
   * [[Files|Files]]
+  * **PvP/**
+  * [[Stats|Stats]]
   * [[Quaggans|Quaggans]]
   * [[Tokeninfo|Tokeninfo]]
   * [[Worlds|Worlds]]
