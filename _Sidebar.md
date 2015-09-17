@@ -12,6 +12,7 @@
   * **PvP/**
     * [[Stats|Stats]]
   * [[Quaggans|Quaggans]]
+  * [[Skins|Skins]]
   * [[Tokeninfo|Tokeninfo]]
   * [[Worlds|Worlds]]
 * **Services**
