@@ -8,6 +8,7 @@
   * **Commerce/Exchange/**
     * [[Coins|Coins]]
     * [[Gems|Gems]]
+  * [[Continens|Continents]]
   * [[Currencies|Currencies]]
   * [[Files|Files]]
   * **PvP/**
