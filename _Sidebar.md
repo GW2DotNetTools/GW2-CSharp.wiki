@@ -11,6 +11,7 @@
   * [[Continens|Continents]]
   * [[Currencies|Currencies]]
   * [[Files|Files]]
+  * [[Maps|Maps]]
   * **PvP/**
     * [[Stats|Stats]]
   * [[Quaggans|Quaggans]]
