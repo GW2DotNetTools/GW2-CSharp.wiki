@@ -8,7 +8,7 @@
   * **Commerce/Exchange/**
     * [[Coins|Coins]]
     * [[Gems|Gems]]
-  * [[Continens|Continents]]
+  * [[Continents|Continents]]
   * [[Currencies|Currencies]]
   * [[Files|Files]]
   * [[Maps|Maps]]
