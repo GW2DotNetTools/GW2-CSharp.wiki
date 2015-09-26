@@ -13,6 +13,7 @@
   * [[Files|Files]]
   * [[Maps|Maps]]
   * **PvP/**
+    * [[Games|Games]]
     * [[Stats|Stats]]
   * [[Quaggans|Quaggans]]
   * [[Skins|Skins]]
