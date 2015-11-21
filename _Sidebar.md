@@ -12,7 +12,9 @@
   * [[Continents|Continents]]
   * [[Currencies|Currencies]]
   * [[Files|Files]]
+  * [[Items|Items]]
   * [[Maps|Maps]]
+  * [[Minis|Minis]]
   * **PvP/**
     * [[Games|Games]]
     * [[Stats|Stats]]
