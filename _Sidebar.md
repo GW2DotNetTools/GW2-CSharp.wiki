@@ -7,9 +7,8 @@
   * [[Achievements|Achievements]]
   * [[Build|Build]]
   * [[Colors|Colors]]
-  * **Commerce/Exchange/**
-    * [[Coins|Coins]]
-    * [[Gems|Gems]]
+  * [[Commerce/Exchange/Coins|Coins]]
+  * [[Commerce/Exchange/Gems|Gems]]
   * [[Commerce/Listings|Commerce/Listings]]
   * [[Commerce/Prices|Commerce/Prices]]
   * [[Continents|Continents]]
@@ -18,12 +17,13 @@
   * [[Items|Items]]
   * [[Maps|Maps]]
   * [[Minis|Minis]]
-  * **PvP/**
-    * [[Games|Games]]
-    * [[Stats|Stats]]
+  * [[PvP/Games|Games]]
+  * [[PvP/Stats|Stats]]
   * [[Quaggans|Quaggans]]
   * [[Skins|Skins]]
   * [[Tokeninfo|Tokeninfo]]
   * [[Worlds|Worlds]]
+  * [[WvW/Matches|Matches]]
+  * [[WvW/Objectives|Objectives]]
 * **Services**
   * [[Render Service|Render Service]]
