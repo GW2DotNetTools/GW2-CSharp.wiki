@@ -21,6 +21,7 @@
   * [[PvP/Games|Games]]
   * [[PvP/Stats|Stats]]
   * [[Quaggans|Quaggans]]
+  * [[Recipes|Recipes]]
   * [[Skins|Skins]]
   * [[Tokeninfo|Tokeninfo]]
   * [[Worlds|Worlds]]
