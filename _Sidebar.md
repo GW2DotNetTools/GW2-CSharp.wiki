@@ -12,6 +12,7 @@
     * [[Exchange/Gems|Gems]]
     * [[Listings|Commerce/Listings]]
     * [[Prices|Commerce/Prices]]
+    * [[Transactions|Transactions]]
   * [[Continents|Continents]]
   * [[Currencies|Currencies]]
   * [[Files|Files]]
